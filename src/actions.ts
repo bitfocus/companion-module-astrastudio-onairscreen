@@ -157,6 +157,7 @@ export function UpdateActions(self: ModuleInstance): void {
 					label: 'State',
 					default: 'TOGGLE',
 					choices: TOGGLE_CHOICES,
+					disableAutoExpression: true,
 				},
 			],
 			callback: async (event) => {
@@ -180,6 +181,7 @@ export function UpdateActions(self: ModuleInstance): void {
 					label: 'State',
 					default: 'TOGGLE',
 					choices: TOGGLE_CHOICES,
+					disableAutoExpression: true,
 				},
 			],
 			callback: async (event) => {
@@ -216,6 +218,7 @@ export function UpdateActions(self: ModuleInstance): void {
 					label: 'State',
 					default: 'TOGGLE',
 					choices: TOGGLE_CHOICES,
+					disableAutoExpression: true,
 				},
 			],
 			callback: async (event) => {
@@ -232,6 +235,7 @@ export function UpdateActions(self: ModuleInstance): void {
 					label: 'State',
 					default: 'TOGGLE',
 					choices: TOGGLE_CHOICES,
+					disableAutoExpression: true,
 				},
 			],
 			callback: async (event) => {
